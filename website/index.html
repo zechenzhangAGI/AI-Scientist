@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The AI Scientist - First comprehensive system for fully automated scientific discovery using Foundation Models">
+    <title>The AI Scientist - Automated Scientific Discovery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="../docs/logo_2.png" alt="AI Scientist Logo">
+                    <span>The AI Scientist</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#papers">Papers</a></li>
+                    <li><a href="#templates">Templates</a></li>
+                    <li><a href="#getting-started">Get Started</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="https://github.com/SakanaAI/AI-Scientist" class="btn-primary" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">The AI Scientist</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Towards Fully Automated Open-Ended Scientific Discovery
+                    </h2>
+                    <p class="hero-description">
+                        The first comprehensive system enabling Foundation Models such as Large Language Models (LLMs)
+                        to perform scientific research independently and discover new knowledge.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#getting-started" class="btn-large btn-primary">Get Started</a>
+                        <a href="https://arxiv.org/abs/2408.06292" class="btn-large btn-secondary" target="_blank">Read Paper</a>
+                        <a href="https://sakana.ai/ai-scientist/" class="btn-large btn-secondary" target="_blank">Blog Post</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Example Papers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Core Templates</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">$15</div>
+                            <div class="stat-label">Per Paper</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <img src="../docs/anim-ai-scientist.gif" alt="AI Scientist in Action" class="hero-animation">
+                        <div class="visual-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About The AI Scientist</h2>
+                <p class="section-subtitle">
+                    Breaking new ground in automated scientific discovery
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        One of the grand challenges of artificial intelligence is developing agents capable of
+                        conducting scientific research and discovering new knowledge.
+                    </p>
+                    <p>
+                        While frontier models have already been used to aid human scientists—for example,
+                        for brainstorming ideas or writing code—they still require extensive manual supervision
+                        or are heavily constrained to specific tasks.
+                    </p>
+                    <p>
+                        <strong>The AI Scientist</strong> represents a paradigm shift: the first comprehensive system
+                        for fully automatic scientific discovery, enabling Foundation Models to perform research
+                        independently from ideation to paper writing.
+                    </p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            </svg>
+                        </div>
+                        <h3>Idea Generation</h3>
+                        <p>Automatically generates novel research ideas based on existing literature and domain knowledge.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                            </svg>
+                        </div>
+                        <h3>Experimentation</h3>
+                        <p>Conducts experiments, writes code, debugs issues, and iterates on implementations autonomously.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Paper Writing</h3>
+                        <p>Produces complete research papers with literature review, methodology, results, and visualizations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">
+                    Everything you need for automated scientific discovery
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-number">01</div>
+                    <h3>Multiple LLM Support</h3>
+                    <p>Works with GPT-4o, Claude Sonnet 3.5, DeepSeek, Gemini, and more. Highest success rates with Claude Sonnet 3.5.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">02</div>
+                    <h3>Literature Integration</h3>
+                    <p>Integrates with Semantic Scholar API for novelty checking and automatic citation management.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">03</div>
+                    <h3>Automated Review</h3>
+                    <p>Includes LLM-powered peer review system to evaluate generated papers with multi-reflection ensemble.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">04</div>
+                    <h3>Extensible Templates</h3>
+                    <p>Easy-to-customize templates for different research domains. Community contributions welcomed.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">05</div>
+                    <h3>GPU Parallelization</h3>
+                    <p>Run multiple experiments in parallel across GPUs for faster iteration and discovery.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">06</div>
+                    <h3>Cost Effective</h3>
+                    <p>Generate complete research papers for less than $15 per paper with Claude Sonnet 3.5.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Example Papers Section -->
+    <section id="papers" class="papers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Example Papers</h2>
+                <p class="section-subtitle">
+                    Research papers automatically generated by The AI Scientist
+                </p>
+            </div>
+            <div class="papers-grid">
+                <div class="paper-card">
+                    <div class="paper-preview">
+                        <div class="paper-badge">2D Diffusion</div>
+                    </div>
+                    <div class="paper-content">
+                        <h3>DualScale Diffusion: Adaptive Feature Balancing for Low-Dimensional Generative Models</h3>
+                        <p>Novel approach to improving diffusion models on low-dimensional datasets through adaptive feature balancing.</p>
+                        <a href="https://github.com/SakanaAI/AI-Scientist/blob/main/example_papers/adaptive_dual_scale_denoising.pdf" class="paper-link" target="_blank">
+                            View Paper →
+                        </a>
+                    </div>
+                </div>
+                <div class="paper-card">
+                    <div class="paper-preview">
+                        <div class="paper-badge">2D Diffusion</div>
+                    </div>
+                    <div class="paper-content">
+                        <h3>Multi-scale Grid Noise Adaptation: Enhancing Diffusion Models For Low-dimensional Data</h3>
+                        <p>Introduces grid-based noise adaptation techniques for enhanced diffusion model performance.</p>
+                        <a href="https://github.com/SakanaAI/AI-Scientist/blob/main/example_papers/grid_based_noise_adaptation.pdf" class="paper-link" target="_blank">
+                            View Paper →
+                        </a>
+                    </div>
+                </div>
+                <div class="paper-card">
+                    <div class="paper-preview">
+                        <div class="paper-badge">2D Diffusion</div>
+                    </div>
+                    <div class="paper-content">
+                        <h3>GAN-Enhanced Diffusion: Boosting Sample Quality and Diversity</h3>
+                        <p>Explores the integration of GAN techniques with diffusion models for improved generation quality.</p>
+                        <a href="https://github.com/SakanaAI/AI-Scientist/blob/main/example_papers/gan_diffusion.pdf" class="paper-link" target="_blank">
+                            View Paper →
+                        </a>
+                    </div>
+                </div>
+                <div class="paper-card">
+                    <div class="paper-preview">
+                        <div class="paper-badge">NanoGPT</div>
+                    </div>
+                    <div class="paper-content">
+                        <h3>StyleFusion: Adaptive Multi-style Generation in Character-Level Language Models</h3>
+                        <p>Novel architecture for character-level language models with adaptive multi-style generation capabilities.</p>
+                        <a href="https://github.com/SakanaAI/AI-Scientist/blob/main/example_papers/multi_style_adapter.pdf" class="paper-link" target="_blank">
+                            View Paper →
+                        </a>
+                    </div>
+                </div>
+                <div class="paper-card">
+                    <div class="paper-preview">
+                        <div class="paper-badge">Grokking</div>
+                    </div>
+                    <div class="paper-content">
+                        <h3>Unlocking Grokking: A Comparative Study of Weight Initialization Strategies</h3>
+                        <p>Investigates the impact of different weight initialization strategies on the grokking phenomenon.</p>
+                        <a href="https://github.com/SakanaAI/AI-Scientist/tree/main/example_papers/weight_initialization_grokking.pdf" class="paper-link" target="_blank">
+                            View Paper →
+                        </a>
+                    </div>
+                </div>
+                <div class="paper-card">
+                    <div class="paper-preview">
+                        <div class="paper-badge">Grokking</div>
+                    </div>
+                    <div class="paper-content">
+                        <h3>Grokking Through Compression: Unveiling Sudden Generalization via MDL</h3>
+                        <p>Explores the relationship between compression and grokking through minimal description length analysis.</p>
+                        <a href="https://github.com/SakanaAI/AI-Scientist/tree/main/example_papers/mdl_grokking_correlation.pdf" class="paper-link" target="_blank">
+                            View Paper →
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="papers-cta">
+                <a href="https://drive.google.com/drive/folders/1G7A0wTqfXVa-cpexjk0oaXakaSJwffEt" class="btn-large btn-primary" target="_blank">
+                    View All Papers
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Templates Section -->
+    <section id="templates" class="templates">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Research Templates</h2>
+                <p class="section-subtitle">
+                    Pre-configured templates for different research domains
+                </p>
+            </div>
+            <div class="templates-grid">
+                <div class="template-card">
+                    <div class="template-header">
+                        <h3>NanoGPT</h3>
+                        <span class="template-badge official">Official</span>
+                    </div>
+                    <p class="template-description">
+                        Investigates transformer-based autoregressive next-token prediction tasks.
+                        Explores architectures, training strategies, and optimization techniques for language models.
+                    </p>
+                    <div class="template-tech">
+                        <span>PyTorch</span>
+                        <span>Transformers</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-header">
+                        <h3>2D Diffusion</h3>
+                        <span class="template-badge official">Official</span>
+                    </div>
+                    <p class="template-description">
+                        Studies improving the performance of diffusion generative models on low-dimensional datasets.
+                        Focuses on novel architectures and training techniques.
+                    </p>
+                    <div class="template-tech">
+                        <span>Diffusion Models</span>
+                        <span>Generative AI</span>
+                        <span>Computer Vision</span>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-header">
+                        <h3>Grokking</h3>
+                        <span class="template-badge official">Official</span>
+                    </div>
+                    <p class="template-description">
+                        Investigates questions about generalization and learning speed in deep neural networks.
+                        Explores the grokking phenomenon and sudden generalization.
+                    </p>
+                    <div class="template-tech">
+                        <span>Deep Learning</span>
+                        <span>Optimization</span>
+                        <span>Theory</span>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-header">
+                        <h3>SEIR Modeling</h3>
+                        <span class="template-badge community">Community</span>
+                    </div>
+                    <p class="template-description">
+                        Infectious disease modeling using SEIR frameworks.
+                        Explores epidemiological simulations and intervention strategies.
+                    </p>
+                    <div class="template-tech">
+                        <span>Epidemiology</span>
+                        <span>Simulation</span>
+                        <span>Public Health</span>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-header">
+                        <h3>MobileNetV3</h3>
+                        <span class="template-badge community">Community</span>
+                    </div>
+                    <p class="template-description">
+                        Image classification research with efficient mobile architectures.
+                        Optimizes neural networks for deployment on resource-constrained devices.
+                    </p>
+                    <div class="template-tech">
+                        <span>Mobile ML</span>
+                        <span>Classification</span>
+                        <span>Edge AI</span>
+                    </div>
+                </div>
+                <div class="template-card">
+                    <div class="template-header">
+                        <h3>Quantum Chemistry</h3>
+                        <span class="template-badge community">Community</span>
+                    </div>
+                    <p class="template-description">
+                        AI applications in quantum chemistry using MACE.
+                        Explores molecular property prediction and computational chemistry.
+                    </p>
+                    <div class="template-tech">
+                        <span>Chemistry</span>
+                        <span>Physics</span>
+                        <span>Scientific ML</span>
+                    </div>
+                </div>
+            </div>
+            <div class="template-note">
+                <p>Want to create your own template? Check out our <a href="https://github.com/SakanaAI/AI-Scientist#making-your-own-template" target="_blank">documentation</a> on making custom templates.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Getting Started Section -->
+    <section id="getting-started" class="getting-started">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Getting Started</h2>
+                <p class="section-subtitle">
+                    Start generating research papers in minutes
+                </p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Install Dependencies</h3>
+                        <div class="code-block">
+                            <pre><code>conda create -n ai_scientist python=3.11
+conda activate ai_scientist
+sudo apt-get install texlive-full
+pip install -r requirements.txt</code></pre>
+                            <button class="copy-btn" data-clipboard-target="code">Copy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Set Up API Keys</h3>
+                        <div class="code-block">
+                            <pre><code>export OPENAI_API_KEY="your-key-here"
+export ANTHROPIC_API_KEY="your-key-here"
+export S2_API_KEY="your-key-here"</code></pre>
+                            <button class="copy-btn" data-clipboard-target="code">Copy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Prepare Templates</h3>
+                        <div class="code-block">
+                            <pre><code>cd templates/nanoGPT
+python experiment.py --out_dir run_0
+python plot.py</code></pre>
+                            <button class="copy-btn" data-clipboard-target="code">Copy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Generate Papers</h3>
+                        <div class="code-block">
+                            <pre><code>python launch_scientist.py \
+  --model "claude-3-5-sonnet-20241022" \
+  --experiment nanoGPT_lite \
+  --num-ideas 2</code></pre>
+                            <button class="copy-btn" data-clipboard-target="code">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="warning-box">
+                <div class="warning-icon">⚠️</div>
+                <div class="warning-content">
+                    <h4>Important Security Notice</h4>
+                    <p>
+                        This codebase will execute LLM-written code. There are various risks associated with this autonomy,
+                        including the use of potentially dangerous packages, web access, and spawning of processes.
+                        Use at your own discretion and ensure proper containerization.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources">
+        <div class="container">
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>Documentation</h3>
+                    <p>Comprehensive guides and API documentation</p>
+                    <a href="https://github.com/SakanaAI/AI-Scientist" target="_blank" class="resource-link">Read Docs →</a>
+                </div>
+                <div class="resource-card">
+                    <h3>Research Paper</h3>
+                    <p>Full technical details and evaluation results</p>
+                    <a href="https://arxiv.org/abs/2408.06292" target="_blank" class="resource-link">Read Paper →</a>
+                </div>
+                <div class="resource-card">
+                    <h3>Community</h3>
+                    <p>Join discussions and contribute templates</p>
+                    <a href="https://github.com/SakanaAI/AI-Scientist/issues" target="_blank" class="resource-link">Get Involved →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../docs/logo_2.png" alt="AI Scientist Logo">
+                        <span>The AI Scientist</span>
+                    </div>
+                    <p class="footer-description">
+                        Towards fully automated open-ended scientific discovery using Foundation Models.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://arxiv.org/abs/2408.06292" target="_blank">Research Paper</a></li>
+                        <li><a href="https://sakana.ai/ai-scientist/" target="_blank">Blog Post</a></li>
+                        <li><a href="https://drive.google.com/drive/folders/1G7A0wTqfXVa-cpexjk0oaXakaSJwffEt" target="_blank">Drive Folder</a></li>
+                        <li><a href="https://github.com/SakanaAI/AI-Scientist" target="_blank">GitHub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Templates</h4>
+                    <ul>
+                        <li><a href="#templates">NanoGPT</a></li>
+                        <li><a href="#templates">2D Diffusion</a></li>
+                        <li><a href="#templates">Grokking</a></li>
+                        <li><a href="https://github.com/SakanaAI/AI-Scientist#community-contributed-templates" target="_blank">Community Templates</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Citation</h4>
+                    <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.875rem;">
+                        Lu et al. (2024)<br>
+                        arXiv:2408.06292
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sakana AI. Released under the MIT License.</p>
+                <p>Built with passion for automated scientific discovery.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
